@@ -2,6 +2,30 @@
 
 This repository is a pnpm/Turborepo monorepo for an e-commerce application. It contains the client and admin web apps, backend services, shared packages, and database packages.
 
+## Create a new Turborepo starter
+
+These steps create a separate starter project from scratch; this repository is already set up as a Turborepo.
+
+1. Run the Turborepo generator:
+
+   ```sh
+   npx create-turbo@latest
+   ```
+
+2. Follow the prompts to choose a project name and package manager.
+3. Change into the generated project directory and install its dependencies:
+
+   ```sh
+   cd <project-name>
+   pnpm install
+   ```
+
+4. Start the generated apps:
+
+   ```sh
+   pnpm dev
+   ```
+
 ## Requirements
 
 - Node.js 24 or newer
