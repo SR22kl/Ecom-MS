@@ -1,3 +1,14 @@
 packages:
   - "apps/*"
   - "packages/*"
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+  "@clerk/shared": true
+  workerd: true
+  '@prisma/engines': false
+  prisma: false
+
+patchedDependencies:
+  kafkajs@2.2.4: patches/kafkajs@2.2.4.patch
